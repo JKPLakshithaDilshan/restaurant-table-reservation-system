@@ -1,2 +1,2 @@
 # restaurant-table-reservation-system
-Web-based restaurant table reservation system for campus student, using Java Spring Boot, MySQL, and Thymeleaf.
+User management module for a web-based restaurant table reservation system built with Java Spring Boot, MySQL, and Thymeleaf.
